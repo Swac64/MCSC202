@@ -1,6 +1,7 @@
 # USER edits
 *.jpg
 *.png
+Shenanigans/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
