@@ -3,7 +3,7 @@
 | Basic Info | --- |
 | --- | --- |
 | Course: | MCSC202: Numeric Methods |
-| Semester: | First 2026 |
+| Semester: | 3rd, 2025 Batch |
 | Instructor: | Saraswati Acharya |
 | GitHub Username: | Swac64 |
 | Repository | <https://github.com/Swac64/MCSC202/tree/main> |
